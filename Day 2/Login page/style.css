@@ -1,0 +1,199 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f2f5;
+}
+
+.container {
+    display: flex;
+    width: 900px;
+    height: 550px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Left Side - Login */
+.login-side {
+    flex: 1.2;
+    background: #fff;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+input[type="email"], 
+input[type="password"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #f4f4f4;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.forgot-link {
+    text-decoration: none;
+    color: #666;
+}
+
+.btn-primary {
+    background-color: #9c27b0;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #7b1fa2;
+}
+
+.social-section {
+    margin-top: 40px;
+    text-align: center;
+    color: #888;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #666;
+    font-size: 1.4rem;
+    margin: 0 12px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #9c27b0;
+}
+
+.footer-copy {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.8rem;
+    color: #ccc;
+}
+
+/* Right Side - Register */
+.register-side {
+    flex: 1;
+    background: linear-gradient(135deg, #6a1b9a, #9c27b0);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.main-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.register-side h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.register-side p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #9c27b0;
+}
+
+/* Input Hover and Focus Effects */
+input[type="email"]:hover, 
+input[type="password"]:hover {
+    background-color: #ededed;
+}
+
+input[type="email"]:focus, 
+input[type="password"]:focus {
+    outline: 2px solid #9c27b0;
+    background-color: #fff;
+}
+
+/* Button scaling effect */
+.btn-primary:active, .btn-outline:active {
+    transform: scale(0.98);
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+    body {
+        height: auto;
+        padding: 20px;
+    }
+
+    .container {
+        flex-direction: column; /* Stacks the purple side under the white side */
+        width: 100%;
+        height: auto;
+    }
+
+    .login-side {
+        padding: 40px 20px;
+    }
+
+    .register-side {
+        padding: 40px 20px;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+}

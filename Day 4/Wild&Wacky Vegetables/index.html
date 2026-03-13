@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wild & Wacky Vegetables</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .sidebar { min-height: 100vh; background-color: #f8f9fa; }
+        .wacky-border { border-width: 5px !important; }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+        <nav class="col-md-3 sidebar p-4 border-end">
+            <h2 class="text-success fw-bold">Wild & Wacky</h2>
+            <p class="text-muted italic">Freshly picked from the weirdest farms.</p>
+            
+            <hr>
+
+            <h5 class="mt-4">Find a Veggie</h5>
+            <form class="d-flex mb-4" role="search">
+                <input class="form-control me-2" type="search" placeholder="e.g. Neon Carrots" aria-label="Search">
+                <button class="btn btn-success" type="submit">Search</button>
+            </form>
+
+            <ul class="list-group list-group-flush mb-4">
+                <li class="list-group-item bg-transparent">Root Vegetables</li>
+                <li class="list-group-item bg-transparent">Alien Fruits</li>
+                <li class="list-group-item bg-transparent">Glow-in-the-dark Greens</li>
+            </ul>
+
+            <div class="text-center mt-auto">
+                <img src="https://via.placeholder.com/200x200?text=Wacky+Logo" 
+                     class="img-fluid border border-success border-4 rounded-circle wacky-border" 
+                     alt="Wacky Veggie Logo">
+            </div>
+        </nav>
+
+        <main class="col-md-9 p-5">
+            
+            <div class="alert alert-danger d-flex align-items-center mb-5" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-exclamation-triangle-fill me-2" viewBox="0 0 16 16">
+                  <path d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5zm.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                </svg>
+                <div>
+                    <strong>Stock Alert:</strong> Our supply of "Screaming Mandrakes" is critically low. Buy now before they start crying!
+                </div>
+            </div>
+
+            <h1 class="display-4">Welcome to the Garden of Oddities</h1>
+            
+            <figure class="my-5 p-4 bg-light border-start border-success border-5">
+              <blockquote class="blockquote">
+                <p>"Nature didn't intend for vegetables to be boring. At Wild & Wacky, we embrace the lumps, bumps, and neon hues."</p>
+              </blockquote>
+              <figcaption class="blockquote-footer">
+                Farmer Barnaby, <cite title="Source Title">The Odd Harvest Monthly</cite>
+              </figcaption>
+            </figure>
+
+            <div class="mb-5 text-center">
+                <img src="https://via.placeholder.com/800x300?text=Our+Wacky+Greenhouse" 
+                     class="img-fluid border border-dark border-2 rounded shadow-sm" 
+                     alt="Greenhouse View">
+            </div>
+
+            <h3 class="mb-3">Today's Wild Catch</h3>
+            <table class="table table-hover align-middle">
+                <thead class="table-success">
+                    <tr>
+                        <th>Veggie Code</th>
+                        <th>Name</th>
+                        <th>Wackiness Rating</th>
+                        <th>Price per lb</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#7721</td>
+                        <td>Electric Purple Cauliflower</td>
+                        <td><span class="badge bg-warning text-dark">High</span></td>
+                        <td>$4.50</td>
+                    </tr>
+                    <tr>
+                        <td>#1098</td>
+                        <td>Dragon-Scale Artichokes</td>
+                        <td><span class="badge bg-danger">Extreme</span></td>
+                        <td>$7.25</td>
+                    </tr>
+                    <tr>
+                        <td>#4432</td>
+                        <td>Polka-Dot Potatoes</td>
+                        <td><span class="badge bg-info text-dark">Medium</span></td>
+                        <td>$2.99</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

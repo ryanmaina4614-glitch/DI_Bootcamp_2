@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobConnect | Post & Find Jobs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">JobConnect</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#features">How it Works</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#jobs">Browse Jobs</a></li>
+                    <li class="nav-item"><a class="btn btn-primary ms-lg-3" href="#">Post a Job</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Connecting Talent with Opportunity</h1>
+            <p class="lead mb-4">The simplest way to post jobs and find your next career move.</p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                <button type="button" class="btn btn-primary btn-lg px-4 gap-3">Hire Talent</button>
+                <button type="button" class="btn btn-outline-light btn-lg px-4">Find a Job</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="card-body">
+                            <h3 class="card-title text-primary">For Employers</h3>
+                            <p class="card-text text-muted">Post your job openings in minutes and reach thousands of qualified candidates across the globe.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Easy-to-use job editor</li>
+                                <li>✓ Dashboard to manage applicants</li>
+                                <li>✓ Direct messaging tools</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="card-body">
+                            <h3 class="card-title text-success">For Job Seekers</h3>
+                            <p class="card-text text-muted">Browse verified listings and apply with a single click. Filter by role, salary, or location.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Personalized job alerts</li>
+                                <li>✓ Professional profile builder</li>
+                                <li>✓ Track your applications</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="jobs" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Latest Job Openings</h2>
+            <div class="list-group">
+                <div class="list-group-item list-group-item-action d-flex justify-content-between align-items-center p-3">
+                    <div>
+                        <h5 class="mb-1">Senior Web Developer</h5>
+                        <p class="mb-1 text-muted">TechCorp Inc. • Remote • $120k - $150k</p>
+                        <span class="badge bg-info text-dark">Full-Time</span>
+                    </div>
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+                <div class="list-group-item list-group-item-action d-flex justify-content-between align-items-center p-3 mt-2">
+                    <div>
+                        <h5 class="mb-1">UI/UX Designer</h5>
+                        <p class="mb-1 text-muted">Creative Studio • New York, NY • $90k - $110k</p>
+                        <span class="badge bg-secondary">Contract</span>
+                    </div>
+                    <button class="btn btn-outline-primary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 JobConnect. Built with Bootstrap.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

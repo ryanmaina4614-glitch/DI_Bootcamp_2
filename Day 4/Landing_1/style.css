@@ -1,0 +1,42 @@
+/* General Layout Adjustments */
+body {
+    padding-top: 56px; /* Offset for the fixed navbar */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- BACKGROUND IMAGE SECTION --- */
+.hero-bg-section {
+    position: relative;
+    height: 70vh; /* Covers 70% of the screen height */
+    min-height: 400px;
+    background: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80') no-repeat center center;
+    background-size: cover;
+    z-index: 1;
+}
+
+/* Dark Overlay to make text pop */
+.hero-bg-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Adjust the 0.6 to make it darker or lighter */
+    z-index: -1;
+}
+
+/* Feature Hover Effects */
+.shadow-sm:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-bg-section {
+        height: auto;
+        padding: 60px 0;
+    }
+}
